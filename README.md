@@ -1,10 +1,11 @@
 # Projeto-final-Mecatronica-211
 Um projeto para entregar para o excelentíssimo professor Paulo Villa
 
-Sistema de Gerenciamento do Campeonato Gaúcho
-Integrantes
+Sistema de Gerenciamento do Campeonato Gaúcho Integrantes
 Lucas Gabriel Brito
 Gustavo Mateus Fortes 
+
+
 Descrição do sistema
 Sistema em linguagem C voltado para o gerenciamento de times e da tabela de classificação do Campeonato Gaúcho. O programa permite cadastrar times com pontuação inicial, listar a tabela em formato de ranking, buscar um time pelo nome, alterar dados de um time (nome e pontuação) e excluir registros, realizando leitura e gravação dos dados em arquivo de texto.
 Como compilar e executar
@@ -29,6 +30,8 @@ Principais structs utilizadas
 Time (em campeonato.h):
 char nome[50]: nome do time.
 int pontos: pontuação do time no campeonato.
+
+
 Principais funções
 carregarTimes(Time t[], int *qtd): lê os registros salvos de campeonato.txt ao iniciar o programa e atualiza o vetor e a quantidade de times.
 salvarNoArquivo(Time t[], int qtd): grava todos os times atuais no arquivo campeonato.txt.
