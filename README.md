@@ -11,9 +11,11 @@ Sistema em linguagem C voltado para o gerenciamento de times e da tabela de clas
 Como compilar e executar
 O projeto é modularizado em linguagem C e pode ser executado no OnlineGDB ou localmente com o compilador GCC (terminal, VS Code, Code::Blocks, Dev-C++, etc.).
 Pelo terminal (Linux, WSL, macOS ou MinGW)
+
 Coloque todos os arquivos (main.c, campeonato.h, campeonato.c, utils.h e utils.c) na mesma pasta.
 Compile com: gcc main.c campeonato.c utils.c -o campeonato
 Execute com: ./campeonato (No Windows, se gerar campeonato.exe, execute campeonato.exe.)
+
 Pelo OnlineGDB
 Mantenha main.c, utils.h, utils.c, campeonato.h e campeonato.c na mesma pasta raiz do projeto.
 Clique em Run para compilar e rodar no console.
@@ -21,15 +23,23 @@ Como o sistema de arquivos do OnlineGDB é temporário entre sessões ou reinici
 
 
 Módulos do projeto
+
 main.c: Função principal, carregamento inicial dos dados, exibição do menu e controle do fluxo via switch.
+
 campeonato.h: Definição da constante MAX_TIMES, da struct Time, include guards e protótipos das funções do campeonato.
+
 campeonato.c: Leitura e escrita em arquivo, ordenação do ranking e funções de cadastro, listagem, busca, alteração e exclusão.
+
 utils.h: Include guard e protótipo da função de exibição do menu.
+
 utils.c: Implementação da função menu de opções para exibir o menu principal.
+
 Principais structs utilizadas
+
 Time (em campeonato.h):
 char nome[50]: nome do time.
 int pontos: pontuação do time no campeonato.
+
 
 
 Principais funções
