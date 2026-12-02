@@ -23,17 +23,12 @@ Clique em Run para compilar e rodar no console.
 Como o sistema de arquivos do OnlineGDB é temporário entre sessões ou reinicializações do ambiente, ao executar localmente ou entregar o projeto, mantenha o executável e o arquivo de dados na mesma pasta.
 
 
-
 Módulos do projeto
 
 main.c: Função principal, carregamento inicial dos dados, exibição do menu e controle do fluxo via switch.
-
 campeonato.h: Definição da constante MAX_TIMES, da struct Time, include guards e protótipos das funções do campeonato.
-
 campeonato.c: Leitura e escrita em arquivo, ordenação do ranking e funções de cadastro, listagem, busca, alteração e exclusão.
-
 utils.h: Include guard e protótipo da função de exibição do menu.
-
 utils.c: Implementação da função menu de opções para exibir o menu principal.
 
 Principais structs utilizadas
